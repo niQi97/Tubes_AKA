@@ -34,5 +34,5 @@ F. Cara Menjalankan
 5. Klik tombol Jalankan Eksperimen.
 6. Amati hasil tabel dan grafik.
 
-## Tujuan
+G. Tujuan
 Membandingkan performa algoritma perkalian matriks melalui eksperimen running time pada berbagai ukuran matriks.
