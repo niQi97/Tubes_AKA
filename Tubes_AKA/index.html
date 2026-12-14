@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AKA Dashboard - Analisis Kompleksitas Algoritma</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>AKA.</h2>
+                <p>Algorithm Analytics</p>
+            </div>
+
+            <nav class="menu">
+                <a href="#dashboard" class="menu-item active">
+                    <span>⌂</span> Dashboard
+                </a>
+
+                <a href="#eksperimen" class="menu-item">
+                    <span>▦</span> Eksperimen
+                </a>
+
+                <a href="#perbandingan" class="menu-item">
+                    <span>▤</span> Perbandingan
+                </a>
+
+                <a href="#visualisasi" class="menu-item">
+                    <span>◷</span> Visualisasi
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-card">
+                    <h3>AKA Project</h3>
+                    <p>
+                        Analisis performa algoritma
+                        perkalian matriks.
+                    </p>
+                    <span>Semester Ganjil 2026/2027</span>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+                <div>
+                    <p class="breadcrumb">Home / Dashboard</p>
+                    <h2>Dashboard Analisis</h2>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-avatar">A</div>
+                    <span>AKA Student</span>
+                </div>
+            </header>
+
+
+            <!-- DASHBOARD -->
+            <section id="dashboard">
+
+                <div class="welcome">
+                    <div>
+                        <h1>Analisis Kompleksitas Algoritma</h1>
+                        <p>
+                            Perbandingan efisiensi algoritma
+                            perkalian matriks standar dan Strassen.
+                        </p>
+                    </div>
+                    <div class="welcome-icon">▦</div>
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="statistics">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">⌘</div>
+                        <p>Jumlah Algoritma</p>
+                        <h2>02</h2>
+                        <span>Iteratif & Rekursif</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">▦</div>
+                        <p>Metode Pengujian</p>
+                        <h2>02</h2>
+                        <span>Standard & Strassen</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">◷</div>
+                        <p>Ukuran Matriks</p>
+                        <h2>2 - 512</h2>
+                        <span>Ukuran pengujian</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EKSPERIMEN -->
+            <section id="eksperimen" class="content-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Eksperimen Algoritma</h2>
+                        <p>Atur parameter pengujian algoritma.</p>
+                    </div>
+                    <span class="section-label">TESTING</span>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="matrixSize">
+                            Ukuran Matriks (n)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="matrixSize"
+                            min="2"
+                            max="512"
+                            value="8"
+                            placeholder="Masukkan ukuran matriks"
+                        >
+
+                        <small>
+                            Contoh: 2, 4, 8, 16, 32, 64
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="algorithm">
+                            Pilih Algoritma
+                        </label>
+
+                        <select id="algorithm">
+                            <option value="standard">
+                                Iteratif (Standard)
+                            </option>
+
+                            <option value="strassen">
+                                Rekursif (Strassen)
+                            </option>
+
+                            <option value="both">
+                                Bandingkan Keduanya
+                            </option>
+                        </select>
+
+                        <small>
+                            Pilih metode yang ingin diuji.
+                        </small>
+                    </div>
+
+                </div>
+
+                <button id="runButton" class="run-button">
+                    Jalankan Eksperimen →
+                </button>
+
+            </section>
+
+
+            <!-- RESULT -->
+            <section class="content-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Hasil Eksperimen</h2>
+                        <p>Informasi hasil pengujian algoritma.</p>
+                    </div>
+                    <span class="section-label">RESULT</span>
+                </div>
+
+                <div id="result" class="result-box">
+                    <div class="empty-icon">◷</div>
+                    <p>
+                        Hasil pengujian akan ditampilkan di sini.
+                    </p>
+                    <small>
+                        Silakan jalankan eksperimen terlebih dahulu.
+                    </small>
+                </div>
+
+            </section>
+
+
+            <!-- COMPARISON TABLE -->
+            <section id="perbandingan" class="content-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Tabel Perbandingan Running Time</h2>
+                        <p>Perbandingan waktu eksekusi algoritma.</p>
+                    </div>
+                    <span class="section-label">DATA</span>
+                </div>
+
+                <div class="table-wrapper">
+                    <div id="tableResult">
+                        <p class="empty-table">
+                            Data perbandingan belum tersedia.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- CHART -->
+            <section id="visualisasi" class="content-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Grafik Running Time</h2>
+                        <p>Visualisasi perbandingan performa algoritma.</p>
+                    </div>
+                    <span class="section-label">ANALYTICS</span>
+                </div>
+
+                <div id="chartResult" class="chart-container">
+                    <div class="empty-icon">▥</div>
+                    <p>Grafik akan ditampilkan di sini.</p>
+                    <small>
+                        Grafik membutuhkan hasil eksperimen.
+                    </small>
+                </div>
+
+                <!-- LINE CHART -->
+                <div class="chart-section">
+                    <h3>Grafik Perbandingan Running Time</h3>
+                    <div id="lineChartResult"></div>
+                </div>
+
+                <!-- LOG-LOG CHART -->
+                <div class="chart-section">
+                    <h3>Grafik Analisis Log-Log</h3>
+                    <div id="logChartResult"></div>
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer>
+                <p>
+                    AKA Dashboard © 2026 |
+                    Analisis Kompleksitas Algoritma
+                </p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="Data/algorithms.js"></script>
+    <script src="Data/risk_matrix.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
